@@ -1,5 +1,25 @@
-main.obj
-main.pdb
-vc140.pdb
-.vscode/
+# Build files
+*.exe
+*.out
+*.o
+*.obj
+
+# Logs
+*.log
 log.txt
+
+# VS Code
+.vscode/
+
+# Visual Studio
+*.vcxproj*
+*.sln
+*.user
+
+# Temporary files
+*.tmp
+*.cache
+
+# OS files
+.DS_Store
+Thumbs.db
