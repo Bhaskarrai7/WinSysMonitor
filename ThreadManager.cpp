@@ -6,6 +6,6 @@ void memoryThread() {
     SystemMonitor sm;
     while(true) {
         sm.printMemoryUsage();
-        Sleep(1000);
+        Sleep(1000) ;
     }
 }

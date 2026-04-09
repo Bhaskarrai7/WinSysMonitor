@@ -10,7 +10,7 @@
 
 class ProcessManager {
 public:
-    void listProcesses();
+    void listProcesses() ;
     void killProcess(DWORD pid);
     void runProgram(const std::string& app);
 };

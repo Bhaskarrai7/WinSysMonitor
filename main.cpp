@@ -55,7 +55,7 @@ int main() {
     t1.detach();
 
     while(true) {
-        system("color 0A");
+        system("color 0A") ;
         cout << "\n===== MENU =====\n";
         cout << "1. List Processes\n";
         cout << "2. Kill Process\n";

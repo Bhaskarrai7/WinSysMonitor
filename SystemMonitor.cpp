@@ -11,7 +11,7 @@
 //     GlobalMemoryStatusEx(&memInfo);
 
 //     cout << "Memory Usage: "
-//          << memInfo.dwMemoryLoad << "%\n";
+//          << memInfo.dwMem oryLoad << "%\n";
 // }
 #include "SystemMonitor.h"
 #include "Logger.h"

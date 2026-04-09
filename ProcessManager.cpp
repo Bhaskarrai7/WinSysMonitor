@@ -7,7 +7,7 @@
 using namespace std;
 
 void ProcessManager::listProcesses() {
-    PROCESSENTRY32 pe32;
+    PROCESSENTRY32 pe32 ;
     HANDLE snapshot = CreateToolhelp32Snapshot(TH32CS_SNAPPROCESS, 0);
 
     if(snapshot == INVALID_HANDLE_VALUE) {
